@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 license = "MIT"
 authors = [{ name = "Salman Javed" }]
 dependencies = [
-    "fastapi==0.162.0",
+    "fastapi==0.162.5",
     "uvicorn[standard]==0.54.0",
     "docker==7.2.0",
 ]
@@ -19,7 +19,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "pytest==9.2.0",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "flake8==7.5.0",
 ]
 
